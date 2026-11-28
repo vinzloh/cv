@@ -12,6 +12,9 @@
 /build
 /dist
 .vercel
+.wrangler
+.cloudflare
+.dev.vars
 
 # misc
 .DS_Store
