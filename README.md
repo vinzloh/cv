@@ -32,12 +32,33 @@ Demo: after deploy, open `https://cv.<your-account>.workers.dev/load/1qg2g3E1F1o
 
 ### Deploy (Cloudflare Workers)
 
+**Automatic:** pushes to **`develop`** run [`.github/workflows/deploy-cloudflare.yml`](.github/workflows/deploy-cloudflare.yml) (`workflow_dispatch` also available). No `cf auth login` in CI — only repository secrets.
+
+**Secrets** (GitHub → **Settings** → **Secrets and variables** → **Actions**):
+
+| Secret | Purpose |
+|--------|---------|
+| `CLOUDFLARE_API_TOKEN` | API token with **Account** → **Workers Scripts** → **Edit** on the target account (Cloudflare template: *Edit Cloudflare Workers*) |
+| `CLOUDFLARE_ACCOUNT_ID` | Account ID from the Cloudflare dashboard (**Workers & Pages** → account sidebar, or **Account home**) |
+
+Verify credentials before the first CI deploy:
+
+```bash
+export CLOUDFLARE_API_TOKEN=… CLOUDFLARE_ACCOUNT_ID=…
+pnpm exec wrangler whoami
+pnpm build && pnpm run deploy:workers
+```
+
+**Manual (local):**
+
 ```bash
 pnpm i
-pnpm build          # or: cf build
-cf auth login       # or set CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID
-cf dev              # local workerd smoke
-cf deploy           # → https://cv.<subdomain>.workers.dev
+pnpm build
+cf auth login       # or export CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID
+pnpm run cf:dev     # local workerd smoke
+pnpm run cf:deploy  # preferred once `cf` supports Astro 6 Build Output
+# until then:
+pnpm run deploy:workers   # → https://cv.<subdomain>.workers.dev
 ```
 
 `1qg2g3E1F1o6cIpt5E6gDh0Ctv-8btBTEY2AYoXJ73eM` is the Google Sheet ID

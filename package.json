@@ -15,6 +15,7 @@
     "preview": "astro preview",
     "cf:dev": "cf dev",
     "cf:deploy": "cf deploy",
+    "deploy:workers": "wrangler deploy --config dist/server/wrangler.json",
     "postinstall": "stale-dep -u",
     "prepare": "husky install",
     "taze": "pnpm dlx taze -r",
