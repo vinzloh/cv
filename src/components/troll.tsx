@@ -43,7 +43,12 @@ export function Troll({ id }: TrollProps) {
     const fetchData = (task: Task) => (res: GoogleSheet) =>
       fetch(`/api/sauron`, {
         method: 'POST',
-        body: JSON.stringify({ url: task.url, trolls: res.data }),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          url: task.url,
+          trolls: res.data,
+          transformSheet: task.transforms,
+        }),
       }).then((r) => r.json());
 
     const updateSheets = (taskIndex: number) => (sheet: TransformSheet) =>
@@ -62,8 +67,8 @@ export function Troll({ id }: TrollProps) {
         tasks.forEach((task, index) =>
           getTaskTransforms(task)
             .then(fetchData(task))
-            .then(updateSheets(index)),
-        ),
+            .then(updateSheets(index))
+        )
       );
   }, [id]);
 

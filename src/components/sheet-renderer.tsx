@@ -1,6 +1,7 @@
 import find from 'lodash/find';
 import Papa from 'papaparse';
 import * as React from 'react';
+
 import 'twind/shim';
 
 import { LoadingSpinner } from '@/components/loading-spinner';
@@ -53,7 +54,7 @@ export function SheetRenderer(props: SheetRendererProps) {
     componentsLayout.forEach((row) => {
       const sheetName = row.component;
       const data = sheet?.[sheetName];
-      if (data && data.length > 0) {
+      if (Array.isArray(data) && data.length > 0) {
         setComponentsHash((prev) => {
           prev[sheetName] = {
             meta: {
@@ -94,7 +95,7 @@ export function SheetRenderer(props: SheetRendererProps) {
           const component = componentsHash[key];
           return (
             <React.Fragment key={key}>
-              {component ? (
+              {component && Array.isArray(component.data) ? (
                 <section
                   className={getStylesClassName(key, '_container')}
                   style={getStyles(key, '_container') as React.CSSProperties}
@@ -148,13 +149,13 @@ export function SheetRenderer(props: SheetRendererProps) {
                                         key={i}
                                         className={getStylesClassName(
                                           key,
-                                          field,
+                                          field
                                         )}
                                       >
                                         {p}
                                       </div>
                                     ))) ||
-                                  item,
+                                  item
                           );
                         })}
                     </div>
