@@ -1,3 +1,5 @@
+import * as React from 'react';
+
 import { findValue } from '@/helpers';
 import { useSheet } from '@/hooks/use-sheet';
 

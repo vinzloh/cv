@@ -28,7 +28,7 @@ https://docs.google.com/spreadsheets/d/1qg2g3E1F1o6cIpt5E6gDh0Ctv-8btBTEY2AYoXJ7
 
 ### Load your own google sheet (share it as a public link)
 
-Demo: after deploy, open `https://cv.<your-account>.workers.dev/load/1qg2g3E1F1o6cIpt5E6gDh0Ctv-8btBTEY2AYoXJ73eM` (replace `<your-account>` with your Cloudflare Workers subdomain). Legacy Vercel demo: https://makeithappen.vercel.app/load/1qg2g3E1F1o6cIpt5E6gDh0Ctv-8btBTEY2AYoXJ73eM
+Demo: https://cv.vince-lohhh.workers.dev/load/1qg2g3E1F1o6cIpt5E6gDh0Ctv-8btBTEY2AYoXJ73eM (home: https://cv.vince-lohhh.workers.dev/)
 
 ### Deploy (Cloudflare Workers)
 
@@ -58,7 +58,7 @@ cf auth login       # or export CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID
 pnpm run cf:dev     # local workerd smoke
 pnpm run cf:deploy  # preferred once `cf` supports Astro 6 Build Output
 # until then:
-pnpm run deploy:workers   # → https://cv.<subdomain>.workers.dev
+pnpm run deploy:workers   # → https://cv.vince-lohhh.workers.dev
 ```
 
 `1qg2g3E1F1o6cIpt5E6gDh0Ctv-8btBTEY2AYoXJ73eM` is the Google Sheet ID
