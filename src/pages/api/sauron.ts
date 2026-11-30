@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 
 import * as $ from 'cheerio';
-import template from 'lodash/template';
+import { template } from 'es-toolkit/compat';
 
 import { tryEval, tryParseJSON } from '@/helpers';
 import { applyTransformSheet, type TrollSpec } from '@/lib/transforms';
