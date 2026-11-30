@@ -3,25 +3,28 @@
   "version": "0.1.0",
   "private": true,
   "engines": {
-    "node": "^20",
+    "node": "^22",
     "pnpm": "^9.5.0"
   },
   "packageManager": "pnpm@9.5.0",
   "scripts": {
-    "dev": "stale-dep && astro dev",
-    "start": "astro dev",
+    "dev": "stale-dep && astro dev --host 0.0.0.0",
+    "start": "astro dev --host 0.0.0.0",
     "build": "astro build",
     "lint": "eslint --cache src/**",
     "preview": "astro preview",
+    "cf:dev": "cf dev -- --host 0.0.0.0",
+    "cf:deploy": "cf deploy",
+    "deploy:workers": "wrangler deploy --config dist/server/wrangler.json",
     "postinstall": "stale-dep -u",
     "prepare": "husky install",
     "taze": "pnpm dlx taze -r",
     "typecheck": "stale-dep && tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@astrojs/react": "^4.2.1",
-    "@astrojs/vercel": "^8.1.1",
-    "astro": "^5.4.2",
+    "@astrojs/cloudflare": "^13.7.0",
+    "@astrojs/react": "^5.0.7",
+    "astro": "^6.4.0",
     "cheerio": "1.0.0",
     "lodash": "4.17.21",
     "papaparse": "^5.3.1",
@@ -30,16 +33,18 @@
     "twind": "^0.16.19"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0-rc.0",
     "@ianvs/prettier-plugin-sort-imports": "^4.4.1",
     "@types/cheerio": "^0.22.31",
     "@types/lodash": "^4.14.197",
-    "@types/node": "^20.17.24",
+    "@types/node": "^22.0.0",
     "@types/papaparse": "^5.3.1",
     "@types/react": "^18.3.18",
     "@types/react-dom": "^18.3.5",
     "@typescript-eslint/eslint-plugin": "^8.26.0",
     "@typescript-eslint/parser": "^8.26.0",
     "autoprefixer": "^10.4.15",
+    "cf": "1.0.0-rc.6",
     "eslint": "^8.57.1",
     "eslint-config-prettier": "^9.0.0",
     "eslint-define-config": "^2.1.0",
@@ -53,11 +58,13 @@
     "prettier": "^3.0.2",
     "prettier-plugin-astro": "^0.12.0",
     "stale-dep": "^0.7.0",
-    "typescript": "^5.8.2"
+    "typescript": "^5.8.2",
+    "wrangler": "^4.83.0"
   },
   "pnpm": {
     "overrides": {
-      "cross-spawn@>=7.0.0 <7.0.5": ">=7.0.5"
+      "cross-spawn@>=7.0.0 <7.0.5": ">=7.0.5",
+      "vite": "7.3.8"
     }
   }
 }
