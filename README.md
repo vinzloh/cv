@@ -36,10 +36,10 @@ Demo: https://cv.vince-lohhh.workers.dev/load/1qg2g3E1F1o6cIpt5E6gDh0Ctv-8btBTEY
 
 **Secrets** (GitHub → **Settings** → **Secrets and variables** → **Actions**):
 
-| Secret | Purpose |
-|--------|---------|
-| `CLOUDFLARE_API_TOKEN` | API token with **Account** → **Workers Scripts** → **Edit** on the target account (Cloudflare template: *Edit Cloudflare Workers*) |
-| `CLOUDFLARE_ACCOUNT_ID` | Account ID from the Cloudflare dashboard (**Workers & Pages** → account sidebar, or **Account home**) |
+| Secret                  | Purpose                                                                                                                            |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `CLOUDFLARE_API_TOKEN`  | API token with **Account** → **Workers Scripts** → **Edit** on the target account (Cloudflare template: _Edit Cloudflare Workers_) |
+| `CLOUDFLARE_ACCOUNT_ID` | Account ID from the Cloudflare dashboard (**Workers & Pages** → account sidebar, or **Account home**)                              |
 
 Verify credentials before the first CI deploy:
 

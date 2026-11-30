@@ -16,7 +16,6 @@ module.exports = defineConfig({
     },
   },
   extends: [
-    'prettier',
     'eslint:recommended',
     'plugin:@typescript-eslint/recommended',
     'plugin:react-hooks/recommended',

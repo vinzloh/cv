@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+
 import * as $ from 'cheerio';
 import template from 'lodash/template';
 

@@ -10,12 +10,12 @@ export const getSheet = (id: string, name: string) =>
     Papa.parse<GoogleSheet>(getBaseUrl(id) + name, {
       ...papaConfig,
       complete: (res) => resolve(res as unknown as GoogleSheet),
-    }),
+    })
   );
 
 export function useSheet(
   id: string | undefined = undefined,
-  name: string = '',
+  name: string = ''
 ): SheetStyles {
   const [sheet, setSheet] = React.useState({});
   const baseUrl = useBaseUrl(id);
