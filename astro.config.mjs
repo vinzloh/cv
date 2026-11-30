@@ -7,10 +7,4 @@ export default defineConfig({
   adapter: cloudflare({}),
   integrations: [react()],
   output: 'server',
-  vite: {
-    esbuild: {
-      // Cloudflare client bundles must not rely on a global `React` for JSX.
-      jsx: 'automatic',
-    },
-  },
 });
