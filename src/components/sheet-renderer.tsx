@@ -1,6 +1,7 @@
 import find from 'lodash/find';
 import Papa from 'papaparse';
 import * as React from 'react';
+// oxlint-disable-next-line import/no-unassigned-import -- twind runtime shim
 import 'twind/shim';
 
 import { LoadingSpinner } from '@/components/loading-spinner';
@@ -143,17 +144,19 @@ export function SheetRenderer(props: SheetRendererProps) {
                               ? undefined
                               : (isLink && stripHTML(field)) ||
                                   (isMultiLine &&
-                                    item.split('\n\n').map((p, i) => (
-                                      <div
-                                        key={i}
-                                        className={getStylesClassName(
-                                          key,
-                                          field
-                                        )}
-                                      >
-                                        {p}
-                                      </div>
-                                    ))) ||
+                                    item
+                                      .split('\n\n')
+                                      .map((p, paragraphIndex) => (
+                                        <div
+                                          key={paragraphIndex}
+                                          className={getStylesClassName(
+                                            key,
+                                            field
+                                          )}
+                                        >
+                                          {p}
+                                        </div>
+                                      ))) ||
                                   item
                           );
                         })}
