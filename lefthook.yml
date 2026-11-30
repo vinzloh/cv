@@ -5,8 +5,8 @@ pre-commit:
       glob: "src/**/*"
       run: pnpm exec oxfmt {staged_files}
       stage_fixed: true
-    eslint:
+    oxlint:
       glob_matcher: doublestar
       glob: "src/**/*.{js,jsx,ts,tsx}"
-      run: pnpm exec eslint --cache --fix {staged_files}
+      run: pnpm exec oxlint --fix {staged_files}
       stage_fixed: true
