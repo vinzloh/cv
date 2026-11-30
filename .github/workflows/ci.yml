@@ -1,6 +1,6 @@
 # https://dev.to/typescripttv/getting-started-with-github-actions-and-workflows-2ki2
 
-name: 'CI'
+name: "CI"
 
 on:
   pull_request:
@@ -32,7 +32,7 @@ jobs:
             pnpm-lock.yaml
             pnpm-workspace.yaml
   lint:
-    name: 'Lint & Typecheck'
+    name: "Lint & Typecheck"
     needs: changed
     if: needs.changed.outputs.any_changed == 'true'
     timeout-minutes: 10
@@ -56,10 +56,13 @@ jobs:
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: ${{ matrix.node-version }}
-          cache: 'pnpm'
+          cache: "pnpm"
 
       - name: Install dependencies
         run: pnpm i
+
+      - name: Format check
+        run: pnpm format:check
 
       - name: Lint
         run: pnpm lint

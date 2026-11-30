@@ -1,5 +1,5 @@
 {
   "name": "cv",
   "compatibility_date": "2025-05-21",
-  "compatibility_flags": ["nodejs_compat"]
+  "compatibility_flags": ["nodejs_compat"],
 }

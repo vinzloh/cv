@@ -1,5 +1,6 @@
-import find from 'lodash/find';
 import type { ParseRemoteConfig } from 'papaparse';
+
+import find from 'lodash/find';
 
 import type { FieldValues } from '@/types';
 
