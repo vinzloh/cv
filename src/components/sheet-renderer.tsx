@@ -1,4 +1,4 @@
-import find from 'lodash/find';
+import { find } from 'es-toolkit/compat';
 import Papa from 'papaparse';
 import * as React from 'react';
 // oxlint-disable-next-line import/no-unassigned-import -- twind runtime shim
