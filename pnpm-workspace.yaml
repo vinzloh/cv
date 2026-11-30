@@ -4,8 +4,14 @@ update:
   githubActions: true
 
 overrides:
+  browserslist@<=4.28.6: '>=4.28.7'
   cross-spawn@>=7.0.0 <7.0.5: '>=7.0.5'
-  vite: 7.3.8
+  mdast-util-to-hast@>=13.0.0 <13.2.1: '>=13.2.1'
+  nanoid@<3.3.18: '>=3.3.18'
+  picomatch@<2.3.2: '>=2.3.2'
+  sharp@<0.35.5: '>=0.35.5'
+  source-map-js@<1.2.2: '>=1.2.2'
+  vite: 8.3.8
 
 allowBuilds:
   lefthook: true

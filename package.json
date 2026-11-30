@@ -23,10 +23,10 @@
     "typecheck": "tsrs -p tsconfig.json --noEmit --fast"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^13.7.0",
-    "@astrojs/react": "^5.0.7",
-    "astro": "^6.4.0",
-    "cheerio": "1.0.0",
+    "@astrojs/cloudflare": "^14.4.9",
+    "@astrojs/react": "^7.1.9",
+    "astro": "^7.4.13",
+    "cheerio": "^1.2.0",
     "es-toolkit": "^1.53.2",
     "papaparse": "^5.3.1",
     "react": "^18.3.1",
@@ -45,9 +45,9 @@
     "lefthook": "^2.2.4",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
-    "postcss": "^8.5.3",
+    "postcss": "^8.5.34",
     "tsrs": "7.1.0-beta.tsrs6",
     "typescript": "^5.8.2",
-    "wrangler": "^4.83.0"
+    "wrangler": "^4.125.0"
   }
 }
