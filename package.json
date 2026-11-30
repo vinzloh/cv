@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "^13.7.0",
-    "@astrojs/react": "^6.0.0",
+    "@astrojs/react": "^5.0.7",
     "astro": "^6.4.0",
     "cheerio": "1.0.0",
     "lodash": "4.17.21",
@@ -63,7 +63,8 @@
   },
   "pnpm": {
     "overrides": {
-      "cross-spawn@>=7.0.0 <7.0.5": ">=7.0.5"
+      "cross-spawn@>=7.0.0 <7.0.5": ">=7.0.5",
+      "vite": "7.3.8"
     }
   }
 }
