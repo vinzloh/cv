@@ -8,6 +8,7 @@ overrides:
   vite: 7.3.8
 
 allowBuilds:
+  '@evilmartians/lefthook': true
   esbuild: true
   sharp: true
   workerd: true

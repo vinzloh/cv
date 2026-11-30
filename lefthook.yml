@@ -1,0 +1,12 @@
+pre-commit:
+  commands:
+    prettier:
+      glob_matcher: doublestar
+      glob: 'src/**/*'
+      run: pnpm exec prettier --write --cache --ignore-unknown {staged_files}
+      stage_fixed: true
+    eslint:
+      glob_matcher: doublestar
+      glob: 'src/**/*.{js,jsx,ts,tsx}'
+      run: pnpm exec eslint --cache --fix {staged_files}
+      stage_fixed: true
