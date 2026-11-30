@@ -79,6 +79,9 @@ importers:
       postcss:
         specifier: ^8.5.3
         version: 8.5.3
+      tsrs:
+        specifier: 7.1.0-beta.tsrs6
+        version: 7.1.0-beta.tsrs6
       typescript:
         specifier: ^5.8.2
         version: 5.8.2
@@ -1426,6 +1429,58 @@ packages:
   '@speed-highlight/core@1.2.24':
     resolution: {integrity: sha512-qeW2e1l78afw8VhRPfPQ1Gjj+KU5XFQ/OFV5ti6eTa9bruO7mJyZtA4vw0ofqmA3tKCkROE9xLk3VZoeRc98nw==}
 
+  '@tsrs/darwin-arm64@7.1.0-beta.tsrs6':
+    resolution: {integrity: sha512-d8a0vUFoT07wFTeifsndeBzU7m1QsIoaZHpjfgZ0tdY5RzQ9Y6ZuTXX9VvwNlkosauWiJpeup/CZvVWvo53GIA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@tsrs/darwin-x64@7.1.0-beta.tsrs6':
+    resolution: {integrity: sha512-q9OND5qMvchBa9b5IDfTKup0qxx7uNNHI7U3ers2X7B9KzXSaGhkNfyvWHBLKUDpjxM5B/EikAzwTTBu1nwaRg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@tsrs/linux-arm64-gnu@7.1.0-beta.tsrs6':
+    resolution: {integrity: sha512-1aYYu1HtPriGHkJOdChCxxL4SZy9uC0UE3iZJeoptk2y54cwXalH4deetcwdpPLzRR/+bXIEIh7c6y6009Hj0Q==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@tsrs/linux-arm64-musl@7.1.0-beta.tsrs6':
+    resolution: {integrity: sha512-s7AfV5rMIkz3t5fW1izFgY4DAi2zaafAuyOuwNckaIiJApXGzNEWlQod8d1f3HwfZDh0rWYAyvXghCnE34pHaw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@tsrs/linux-x64-gnu@7.1.0-beta.tsrs6':
+    resolution: {integrity: sha512-iwhGrdOxdiBSmrgzkndVSkaMj1hNMe4xaOjVPBiWEJe5f34ZwB8fmjqaoNLphCy6oJKYmXgbVGDtiyfoSBKzRQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@tsrs/linux-x64-musl@7.1.0-beta.tsrs6':
+    resolution: {integrity: sha512-k+Q/1EaDCP8iLKdqkLDJgrXqEPKTjDY+AOmxzTvTANT38zQGzph+i4KF1yn1WNfP2jz9H5KOnf51y/0eR5ST/A==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@tsrs/win32-arm64@7.1.0-beta.tsrs6':
+    resolution: {integrity: sha512-W2bIN4OUiOTgftTLa6vttUZhfmyqWwfbDy1HPC37Gi73WVxMzgSrKdJq94K1hQn7vZxq7nc0yYSvzL+yeL/9sQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@tsrs/win32-x64@7.1.0-beta.tsrs6':
+    resolution: {integrity: sha512-4l13bFxQer0676XTxwVh8aQeamhN1Z4/fwG8voW//j8diSHOtd8E6yeCDgsHTx2XkaEMCTujYTCahZQUw01WrA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [win32]
+
   '@types/babel__core@7.20.5':
     resolution: {integrity: sha512-qoQprZvz5wQFJwMDqeseRXWv3rqMvhgpbXFfVyWhbx9X47POIA6i/+dXefEmZKoAgOaTdaIgNSMqMIU61yRyzA==}
 
@@ -2703,6 +2758,11 @@ packages:
 
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
+
+  tsrs@7.1.0-beta.tsrs6:
+    resolution: {integrity: sha512-In0vDGTLuIoGkW+yN8cwvyxJq04TEgrPJqA5I4l8Y4RBzDuORr1own/9Dj6jfXQRnKYixvZJN0ylUgSbY905bA==}
+    engines: {node: '>=16.20.0'}
+    hasBin: true
 
   twind@0.16.19:
     resolution: {integrity: sha512-/9H7I/Xzji6UZ+x1V8/llcQSAI0bINqpZtvAqqTzuU/qAdzRCnrpaME8x57k8tUu2KbosjSQE85sSwcLBGD1DQ==}
@@ -4015,6 +4075,30 @@ snapshots:
   '@sindresorhus/is@7.2.0': {}
 
   '@speed-highlight/core@1.2.24': {}
+
+  '@tsrs/darwin-arm64@7.1.0-beta.tsrs6':
+    optional: true
+
+  '@tsrs/darwin-x64@7.1.0-beta.tsrs6':
+    optional: true
+
+  '@tsrs/linux-arm64-gnu@7.1.0-beta.tsrs6':
+    optional: true
+
+  '@tsrs/linux-arm64-musl@7.1.0-beta.tsrs6':
+    optional: true
+
+  '@tsrs/linux-x64-gnu@7.1.0-beta.tsrs6':
+    optional: true
+
+  '@tsrs/linux-x64-musl@7.1.0-beta.tsrs6':
+    optional: true
+
+  '@tsrs/win32-arm64@7.1.0-beta.tsrs6':
+    optional: true
+
+  '@tsrs/win32-x64@7.1.0-beta.tsrs6':
+    optional: true
 
   '@types/babel__core@7.20.5':
     dependencies:
@@ -5769,6 +5853,17 @@ snapshots:
 
   tslib@2.8.1:
     optional: true
+
+  tsrs@7.1.0-beta.tsrs6:
+    optionalDependencies:
+      '@tsrs/darwin-arm64': 7.1.0-beta.tsrs6
+      '@tsrs/darwin-x64': 7.1.0-beta.tsrs6
+      '@tsrs/linux-arm64-gnu': 7.1.0-beta.tsrs6
+      '@tsrs/linux-arm64-musl': 7.1.0-beta.tsrs6
+      '@tsrs/linux-x64-gnu': 7.1.0-beta.tsrs6
+      '@tsrs/linux-x64-musl': 7.1.0-beta.tsrs6
+      '@tsrs/win32-arm64': 7.1.0-beta.tsrs6
+      '@tsrs/win32-x64': 7.1.0-beta.tsrs6
 
   twind@0.16.19(typescript@5.8.2):
     dependencies:
