@@ -4,11 +4,11 @@
   "private": true,
   "engines": {
     "node": "^22",
-    "pnpm": "^9.5.0"
+    "pnpm": "11.29.0"
   },
-  "packageManager": "pnpm@9.5.0",
+  "packageManager": "pnpm@11.29.0",
   "scripts": {
-    "dev": "stale-dep && astro dev --host 0.0.0.0",
+    "dev": "astro dev --host 0.0.0.0",
     "start": "astro dev --host 0.0.0.0",
     "build": "astro build",
     "lint": "eslint --cache src/**",
@@ -16,10 +16,9 @@
     "cf:dev": "cf dev -- --host 0.0.0.0",
     "cf:deploy": "cf deploy",
     "deploy:workers": "wrangler deploy --config dist/server/wrangler.json",
-    "postinstall": "stale-dep -u",
     "prepare": "husky install",
     "taze": "pnpm dlx taze -r",
-    "typecheck": "stale-dep && tsc -p tsconfig.json --noEmit"
+    "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^13.7.0",
@@ -57,14 +56,7 @@
     "postcss": "^8.5.3",
     "prettier": "^3.0.2",
     "prettier-plugin-astro": "^0.12.0",
-    "stale-dep": "^0.7.0",
     "typescript": "^5.8.2",
     "wrangler": "^4.83.0"
-  },
-  "pnpm": {
-    "overrides": {
-      "cross-spawn@>=7.0.0 <7.0.5": ">=7.0.5",
-      "vite": "7.3.8"
-    }
   }
 }

@@ -1,0 +1,13 @@
+verifyDepsBeforeRun: true
+
+update:
+  githubActions: true
+
+overrides:
+  cross-spawn@>=7.0.0 <7.0.5: '>=7.0.5'
+  vite: 7.3.8
+
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: true
