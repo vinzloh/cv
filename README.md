@@ -72,11 +72,13 @@ https://twitter.com/vinzloh
 
 ## Getting Started
 
-Requires **Node 22.12+** (see `.nvmrc`).
+Requires **Node 22.12+** (see `.nvmrc`). Checkout branch `cursor/cloudflare-migration-466a` (or `develop` after [PR #99](https://github.com/vinzloh/cv/pull/99) merges) — `develop` before merge has no `cf` scripts and expects Node 20.
 
 ```bash
-$ pnpm i
-$ pnpm dev      # Astro dev (workerd via Cloudflare adapter)
+$ pnpm i          # required; otherwise `cf: not found`
+$ pnpm dev        # Astro dev in workerd (--host 0.0.0.0 for cloud / LAN preview)
 # or
-$ pnpm run cf:dev
+$ pnpm run cf:dev # same stack via cf CLI (forwards --host to astro dev)
 ```
+
+Dev listens on **port 4321** by default (Astro). Scripts pass `--host 0.0.0.0` so a **Cursor cloud desktop** or other remote browser can use the **Network** URL printed in the terminal, not `localhost`. For localhost-only, run `pnpm exec astro dev`.
