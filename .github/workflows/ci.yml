@@ -67,6 +67,9 @@ jobs:
       - name: Lint
         run: pnpm lint
 
+      - name: Generate Astro types
+        run: pnpm astro sync
+
       - name: Typecheck
         run: pnpm typecheck
   checks-passed:
