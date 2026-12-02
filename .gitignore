@@ -12,9 +12,15 @@
 /build
 /dist
 .vercel
+.wrangler
+.cloudflare
+.dev.vars
 
 # misc
 .DS_Store
+
+# Astro generated types/cache
+.astro
 
 # debug
 npm-debug.log*
@@ -29,6 +35,5 @@ yarn-error.log*
 
 .vscode
 
-.eslintcache
 
 tsconfig.tsbuildinfo

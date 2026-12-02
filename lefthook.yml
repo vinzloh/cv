@@ -1,0 +1,12 @@
+pre-commit:
+  commands:
+    oxfmt:
+      glob_matcher: doublestar
+      glob: "src/**/*"
+      run: pnpm exec oxfmt {staged_files}
+      stage_fixed: true
+    oxlint:
+      glob_matcher: doublestar
+      glob: "src/**/*.{js,jsx,ts,tsx}"
+      run: pnpm exec oxlint --fix {staged_files}
+      stage_fixed: true
