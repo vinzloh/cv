@@ -19,7 +19,6 @@ jobs:
   deploy:
     name: Build and deploy cv
     runs-on: ubuntu-latest
-    environment: Production
     timeout-minutes: 15
     steps:
       - name: Checkout
