@@ -12,6 +12,7 @@ overrides:
   sharp@<0.35.5: '>=0.35.5'
   source-map-js@<1.2.2: '>=1.2.2'
   vite: 8.3.8
+  ws@>=8.0.0 <8.23.0: 8.23.1
 
 allowBuilds:
   lefthook: true
