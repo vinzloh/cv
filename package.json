@@ -18,7 +18,7 @@
     "cf:dev": "cf dev -- --host 0.0.0.0",
     "cf:deploy": "cf deploy",
     "deploy:workers": "wrangler deploy --config dist/server/wrangler.json",
-    "prepare": "lefthook install",
+    "prepare": "node scripts/prepare-lefthook.mjs",
     "taze": "pnpm dlx taze -r",
     "typecheck": "tsrs -p tsconfig.json --noEmit --fast"
   },
@@ -48,6 +48,6 @@
     "postcss": "^8.5.34",
     "tsrs": "7.1.0-beta.tsrs6",
     "typescript": "^5.8.2",
-    "wrangler": "^4.125.0"
+    "wrangler": "4.170.0"
   }
 }
