@@ -1,4 +1,4 @@
-# Deploy the `cv` Worker to Cloudflare after changes land on develop.
+# Deploy the `cv` Worker to Cloudflare after changes land on main.
 # https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/
 # Astro 7 + @astrojs/cloudflare writes `dist/server/wrangler.json` (not `.cloudflare/output`),
 # so production upload uses Wrangler until `cf deploy` supports this Build Output layout.
@@ -8,7 +8,7 @@ name: Deploy Cloudflare Workers
 on:
   push:
     branches:
-      - develop
+      - main
   workflow_dispatch:
 
 concurrency:
