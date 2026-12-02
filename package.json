@@ -48,6 +48,6 @@
     "postcss": "^8.5.34",
     "tsrs": "7.1.0-beta.tsrs6",
     "typescript": "^5.8.2",
-    "wrangler": "^4.125.0"
+    "wrangler": "4.170.0"
   }
 }

@@ -56,4 +56,5 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           packageManager: pnpm
+          wranglerVersion: "4.170.0"
           command: deploy --config dist/server/wrangler.json
