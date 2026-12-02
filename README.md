@@ -72,10 +72,12 @@ https://twitter.com/vinzloh
 
 ## Getting Started
 
-Requires **Node 22.12+** (see `.nvmrc`). Checkout branch `cursor/cloudflare-migration-466a` (or `develop` after [PR #99](https://github.com/vinzloh/cv/pull/99) merges) — `develop` before merge has no `cf` scripts and expects Node 20.
+Tool versions (Node 22, pnpm) are pinned in [`mise.toml`](mise.toml). Install [mise](https://mise.jdx.dev/getting-started.html), then:
 
 ```bash
+$ mise install    # Node + pnpm from mise.toml
 $ pnpm i          # required; otherwise `cf: not found`
+$ mise check      # lint + typecheck
 $ pnpm dev        # Astro dev in workerd (--host 0.0.0.0 for cloud / LAN preview)
 # or
 $ pnpm run cf:dev # same stack via cf CLI (forwards --host to astro dev)

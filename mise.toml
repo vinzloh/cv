@@ -1,0 +1,12 @@
+[tools]
+node = "22.23.4"
+"npm:pnpm" = "11.29.0"
+
+[tasks.lint]
+run = ["pnpm --silent run lint"]
+
+[tasks.typecheck]
+run = ["pnpm --silent run typecheck"]
+
+[tasks.check]
+depends = ["lint", "typecheck"]
